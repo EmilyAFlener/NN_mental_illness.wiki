@@ -49,6 +49,8 @@ Deep Learning Dictionary
 
 ## Libraries
 
+[Library Vetting](https://analyticsindiamag.com/top-7-python-neural-network-libraries-for-developers/)
+
 [Keras Documentation](https://keras.io/guides/)
 
 [TensorFlow Documentation](https://www.tensorflow.org/resources/models-datasets)
