@@ -4,7 +4,7 @@ Deep Learning Dictionary
 
 ## Model Architecture
 
-### [Models](https://keras.io/api/models/)
+### [Model Type](https://keras.io/api/models/)
 
 ### [Activation Function](https://keras.io/api/layers/activations/)
 
