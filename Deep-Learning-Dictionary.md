@@ -2,11 +2,11 @@ Deep Learning Dictionary
 
 
 
-***
-
 ## Model Architecture
 
-### Activation Function
+### [Models](https://keras.io/api/models/)
+
+### [Activation Function](https://keras.io/api/layers/activations/)
 
 ### Input Data
 
@@ -15,27 +15,37 @@ Deep Learning Dictionary
 ### Weights
 
 
-***
+
 
 ## Model Training
 
 ### Loss Function
 
-### Gradient Descent
+### [Gradient Descent](https://towardsdatascience.com/a-primer-on-gradient-descent-410f2d1a0eaa)
 
 
-***
 
 ## Hyperparameter Tuning
 
 ### Batch Size
 
+### Early Stopping
+
 ### Epoch Quantity
 
 ### Optimization Algorithms (Optimizer)
 
+### Regularization
 
-***
+
+
+## Error Analysis
+
+### Bias
+
+### Variance
+
+
 
 ## Libraries
 
